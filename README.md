@@ -17,7 +17,7 @@ Al abrirse, la app:
 
 ## Requisitos
 
-- Python 3.10 o superior
+- Python 3.12 (Recomendado) o superior 
 - La siguiente librería:
 
 ```bash
